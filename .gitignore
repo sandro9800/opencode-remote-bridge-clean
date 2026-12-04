@@ -1,0 +1,9 @@
+node_modules/
+.bridge-token
+.env
+.env.*
+!.env.example
+*.log
+.state/
+.DS_Store
+Thumbs.db
